@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lokesh-kumar-733893422/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:lokeshchennaparapu@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="tel:+918328560329"><img src="https://img.shields.io/badge/Phone-+91_8328560329-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"/></a>
   <a href="https://github.com/lokeshkumar13"><img src="https://img.shields.io/badge/GitHub-lokeshkumar13-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
@@ -17,6 +18,15 @@
 - 📚 Currently deepening my knowledge of **Advance Java** (Servlets, JSP, JDBC, Hibernate)
 - 🍽️ Built full stack projects with **Dashboard, Admin Panel and User Panel** modules
 - 💼 Open to **Java Full Stack Developer** opportunities (Fresher) in Hyderabad
+
+---
+
+## 🎓 Education
+
+| Degree | Year | Score |
+|--------|------|-------|
+| **MCA** (Master of Computer Applications) | Completed May 2026 | 72% |
+| **B.Sc** | Completed April 2024 | 7.58 / 10 CGPA |
 
 ---
 
@@ -55,6 +65,7 @@ A Bhimavaram-inspired food delivery web application with **Dashboard, Admin Pane
 - 50+ food items with category filtering (Veg, Non-Veg, Biryani, Desserts)
 - 8+ REST APIs with complete CRUD operations
 - Admin-to-user data flow for managing menu items
+- 3 JPA entities with clean layered architecture
 - **Tech:** Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, JavaScript (Fetch API, CORS)
 
 🔗 [View Repository](https://github.com/lokeshkumar13/foodie-hub-)
